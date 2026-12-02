@@ -8,6 +8,8 @@ support, version introduced, licensing status and examples.
 
 Built and maintained by [Darrin Southern](https://www.linkedin.com/in/darrin-southern/) from [CadenceUX](https://cadenceux.com.au).
 
+**Learn more:** the post [FileMaker Developer Skill Collection](https://www.cadenceux.com.au/post/filemaker-developer-skill-collection), and [Lesson 08: FileMaker Skills Orchestrator](https://www.cadenceux.com.au/academy/filemaker-skills-orchestrator) in the free Train Your FileMaker AI Agent class.
+
 ## What it does
 
 - **Looks up any MBS function** through `references/index.json` (component to group file) and
