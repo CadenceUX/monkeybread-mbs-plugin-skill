@@ -14,7 +14,7 @@ compatibility: >-
   or code execution; the live-doc and release checks need web fetch.
 metadata:
   author: Darrin Southern, CadenceUX
-  version: "2.1.1"
+  version: "2.1.2"
 ---
 
 # MBS FileMaker Plugin — Reference Skill
@@ -74,6 +74,16 @@ imply it fails outright. For `unknown_license` functions, or anything in
 DynaPDF/XL/Saxon (which need their own separate paid add-on on top of base
 registration), say the licensing/add-on requirement is unconfirmed or required
 rather than assuming it'll just work with no consequence.
+
+## Requirements
+
+| Kind | Name | Used for | Surfaces |
+|---|---|---|---|
+| API | `www.mbsplugins.eu`, `www.monkeybreadsoftware.com` (public, no key) | Live doc pages and the plug-in version self-check | Any surface that can fetch |
+| API | `raw.githubusercontent.com` (public, no key) | This skill's own version check | Any surface that can fetch |
+| CLI | `filemaker` (Claris ADK 0.18+), with `FMADK_PLUGINS` / `FMADK_PLUGINS_SKIP` | Seeing which plug-ins ADK reads, skipping one that hangs, and harvesting the installed plug-in's functions, on request | Claude Code with ADK |
+
+Routine lookups need none of these: they read the catalog in `references/`.
 
 ## How to look up a function
 
@@ -220,6 +230,14 @@ per-status counts. Group-file numbers change on every rebuild, so always resolve
 - Deprecated functions were **absent** from catalog versions before v1.3 (the vendor's
   docset didn't index most of them) — their presence here is deliberate, so Claude can
   explain legacy scripts and point at replacements, not an endorsement for new code.
+
+**Under Claris's ADK (0.18 or later):** ADK's `filemaker` engine reads plug-ins only from
+FileMaker Pro 26's Extensions folders, so a copy installed only for an older FileMaker Pro isn't
+seen. `filemaker --plugin-status` prints what the scan found and what was read from each
+plug-in, without running plug-in code. If a plug-in hangs ADK, `FMADK_PLUGINS_SKIP=<name>`
+skips it (`FMADK_PLUGINS=off` reads none). `filemaker --harvest-plugins=<path>` writes the
+installed plug-ins' functions and script steps to `<path>` as JSON. It runs plug-in code, so ask
+first. It's the quickest check of this catalog against the version the developer actually has.
 
 ## Regenerating the catalog
 

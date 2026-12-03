@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.2] — 2026-12-04
+
+Claris ADK 0.18.0. No catalog change.
+
+### Changed
+
+- Under Claris's ADK 0.18: the `filemaker` engine reads plug-ins only from FileMaker Pro 26's
+  Extensions folders; `filemaker --plugin-status`, `FMADK_PLUGINS_SKIP` for a plug-in that hangs,
+  and `filemaker --harvest-plugins` to check the catalog against the installed version.
+- A `## Requirements` section: the live doc sites, GitHub for the version check, and ADK's
+  `filemaker` CLI.
+
 ## [2.1.1] — 2026-11-19
 
 `cadenceux-dx` replaces the retired `fmp-dev-orchestrator`, and Claris's public FileMaker
