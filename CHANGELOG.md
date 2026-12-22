@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.1.3] — 2026-12-22
+
+`beezwax-bbox-plugin` is retired. No catalog change.
+
+### Changed
+
+- The bBox near-miss in the evals no longer names it.
+- The update check compares against this version. It still said 2.1.1.
+
+### Verified
+
+- Catalog identical to 2.1.2. `validate_skill.py` clean. Evals not re-run.
+
 ## [2.1.2] — 2026-12-04
 
 Claris ADK 0.18.0. No catalog change.
