@@ -8,7 +8,7 @@ support, version introduced, licensing status and examples.
 
 Built and maintained by [Darrin Southern](https://www.linkedin.com/in/darrin-southern/) from [CadenceUX](https://cadenceux.com.au).
 
-**Learn more:** the post [FileMaker Developer Skill Collection](https://www.cadenceux.com.au/post/filemaker-developer-skill-collection), and [Lesson 08: FileMaker Skills Orchestrator](https://www.cadenceux.com.au/academy/filemaker-skills-orchestrator) in the free Train Your FileMaker AI Agent class.
+**Learn more:** the post [FileMaker Developer Skill Collection](https://www.cadenceux.com.au/post/filemaker-developer-skill-collection).
 
 ## What it does
 
@@ -60,8 +60,7 @@ double-click it.
 
 ## Related skills
 
-Part of the CadenceUX FileMaker set: [goya-be-plugin](https://github.com/CadenceUX/goya-be-plugin-skill),
-[beezwax-bbox-plugin](https://github.com/CadenceUX/beezwax-bbox-plugin-skill) and
+Part of the CadenceUX FileMaker set: [goya-be-plugin](https://github.com/CadenceUX/goya-be-plugin-skill) and
 [claris-filemaker-pro](https://github.com/CadenceUX/claris-filemaker-pro-skill).
 
 ## Licence
